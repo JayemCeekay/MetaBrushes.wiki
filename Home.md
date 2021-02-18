@@ -30,6 +30,8 @@ _Ex: /b mb m1.0_
 **MetaCylinders Brush:**<br>
 /b mc m[decimal] <flip> -- _Places a cylinder of discs going upwards with a height equal to your voxelheight /vh that will attempt to blend into existing material. The flip parameter will make it go down from where you click instead._
 
+## Brushes Coming Next Update
+
 **MetaLift Brush**<br>
 /b ml m[decimal] a[decimal] -- _Raises the terrain at each point based off the angle a and your intensity multiplier m._
 
