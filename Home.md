@@ -31,7 +31,7 @@ _Ex: /b mb m1.0_
 /b mc m[decimal] <flip> -- _Places a cylinder of discs going upwards with a height equal to your voxelheight /vh that will attempt to blend into existing material. The flip parameter will make it go down from where you click instead._
 
 **Hydrosion Brush**<br>
-/b hydr r[decimal] m[decimal] c[integer] l[integer] -- _Simulates hydraulic erosion starting from a number of points c that last a lifetime l rolling down the landscape. The intensity of the erosion is based off the multiplier m and the radius of the erosion r. Gunpowder will repeat your previous arrow operations but with a continually smaller radius. Leaving the m value at 0.0 will make erosion automagically adjust based off sediment collected._
+/b hydr r[decimal] m[decimal] c[integer] l[integer] -- _Simulates hydraulic erosion starting from a number of points c that last a lifetime l rolling down the landscape. The intensity of the erosion is based off the multiplier m and the radius of the erosion r. Your brush size will determine the area droplets can begin in. Leaving the m value at 0.0 will make erosion automagically adjust based off sediment collected._
 
 **Directional Overlay Brush**<br>
 /b dover d[integer] <all> <vision> -- _Similar behavior as overlay brush, but acting in a specified direction. The first two clicks of the arrow allow you to set the direction. The third click clears the direction. Gunpowder will perform an overlay in the current set direction._
