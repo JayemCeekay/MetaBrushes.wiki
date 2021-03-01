@@ -24,30 +24,28 @@ _Ex: /b mb m1.0_
 **MetaBalls Brush:**<br>
 /b mb m[decimal] -- _Places a metaball at the location you click that will blend into the surrounding area. Replace # with a number between 0.5 and 1.25. Values above 1.0 make the brush place less material, values below make it place more._
 
-Example presets:
-/b mb m1.0 with a brush size of /b 8 - 12.
+> Example presets:<br>
+> /b mb m1.0 with a brush size of /b 8 - 12.
 
 **MetaVoxels Brush:**<br>
 /b mvx m[decimal] -- _Same as MetaBalls brush but in a cube area._
 
-Example presets:
-/b mvx m1.0 with a brush size of /b 8 - 12.
+> Example presets:<br>
+> /b mvx m1.0 with a brush size of /b 8 - 12.
 
 **MetaCylinders Brush:**<br>
 /b mc m[decimal] <flip> -- _Places a cylinder of discs going upwards with a height equal to your voxelheight /vh that will attempt to blend into existing material. The flip parameter will make it go down from where you click instead._
 
-Example presets:
-/b mc m1.0 flip with a /vh of 5 and /b of 8.
+> Example presets:<br>
+> /b mc m1.0 flip with a /vh of 5 and /b of 8.
 
 **Hydrosion Brush**<br>
 /b hydr r[decimal] m[decimal] c[integer] l[integer] -- _Simulates hydraulic erosion starting from a number of points c that last a lifetime l rolling down the landscape. The intensity of the erosion is based off the multiplier m and the radius of the erosion r. Your brush size will determine the area droplets can begin in. Leaving the m value at 0.0 will make erosion automagically adjust based off sediment collected._
 
-Example presets:
-/b hydr c10 l100 r2 with a /b of 10 and a /v of a placeholder such as wool. After using arrow a few times to set some paths, replace wool with air.
-
-/b hydr c0 l100 r2 with a /b of 0. - This lets you set a single path beginning exactly where you click.
-
-/b hydr c0 l50 r10 with a /b of 0. - This lets you get a rather short and wide path. (may be slower to execute)
+> Example presets:<br>
+> /b hydr c10 l100 r2 with a /b of 10 and a /v of a placeholder such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
+> /b hydr c0 l100 r2 with a /b of 0. - This lets you set a single path beginning exactly where you click.<br>
+> /b hydr c0 l50 r10 with a /b of 0. - This lets you get a rather short and wide path. (may be slower to execute)
 
 **Directional Overlay Brush**<br>
 /b dover d[integer] <all> <vision> -- _Similar behavior as overlay brush, but acting in a specified direction. The first two clicks of the arrow allow you to set the direction. The third click clears the direction. Gunpowder will perform an overlay in the current set direction._
@@ -56,19 +54,18 @@ _The all parameter will make it overlay all blocks, instead of just natural ones
 
 _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough blocks to reach your set depth._
 
-Example presets:
-/b dover d3 - Overlays to a maximum depth of 3 blocks in the direction you look.
+> Example presets:<br>
+> /b dover d3. Overlays to a maximum depth of 3 blocks in the direction you look.
 
 **Enhanced Spline Brush**<br>
 /b es sr[integer] er[integer] q[integer] t[decimal] c[decimal] b[decimal] -- _Generates a tcb spline from the points you set using arrow. You can specify a starting radius, ending radius, and quality setting with sr, er, and q. You can specify tension, continuity, and bias with t, c, and b._
 
-Example Presets:
-/b es sr10 er0 q10 t0 c0 b0. This can get you a nice smooth winding cone shape depending how you set your points.
-
-/b es sr10 er10 q10 t0 c0 b0. This lets you get a nice tube.
+> Example presets:<br>
+> /b es sr10 er0 q10 t0 c0 b0. This can get you a nice smooth winding cone shape depending how you set your points.<br>
+> /b es sr10 er10 q10 t0 c0 b0. This lets you get a nice tube.
 
 **MetaSplines Brush:**<br>
 /b ms r[decimal] m[integer] -- _Creates a MetaSpline using the points you set with the arrow, and finalize with gunpowder._
 
-Example presets:
-/b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
+> Example presets:<br>
+> /b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
