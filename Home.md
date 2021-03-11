@@ -10,8 +10,6 @@ Spigot 1.15.2+ -- Requires FastAsyncWorldEdit and FastAsyncVoxelSniper
 
 Spigot 1.12.2 -- Requires FastAsyncVoxelSniper and VoxelSniper 5
 
-Sponge 7.3.0 -- Requires VoxelSniper 8
-
 All versions are accessible through my [Patreon](https://www.patreon.com/JayemCeekay)!
 
 ***
@@ -69,3 +67,17 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 
 > Example presets:<br>
 > /b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
+
+***
+
+## Permissions:
+
+* voxelsniper.brush.metaballs
+* voxelsniper.brush.metacylinders
+* voxelsniper.brush.metavoxels
+* voxelsniper.brush.directionalOverlay
+* voxelsniper.brush.hydrosion
+* voxelsniper.brush.enhancedSpline
+* voxelsniper.brush.metaterrace
+* voxelsniper.brush.metasplines
+* voxelsniper.brush.erodeblend
