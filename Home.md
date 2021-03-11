@@ -68,6 +68,26 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 > Example presets:<br>
 > /b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
 
+**MetaTerrace Brush:**<br>
+/b mt <flip> tm[decimal] bm[decimal] ts[integer] bs[integer] th[integer] bh[integer] <flip> -- _Creates a MetaTerrace starting at the point you click going down._
+
+parameter descriptions:<br>
+Intensity Scaling Multiplier: m[decimal] -- Intensity of the blending effect with surrounding terrain.<br>
+Top Steepness Multiplier: tm[decimal] -- Top will have a slope of tm.<br>
+Bottom Steepness Multiplier: bm[decimal] -- Bottom will have a slope of bm.<br>
+Top Max Size: ts[integer] -- Top will start and brush size and go to ts.<br>
+Bottom Max Size: bs[integer] -- Bottom will start at ts and end at bs.<br>
+Top Max Height: th[integer] -- max hieght of top part.<br>
+Bottom Max Height: bh[integer] -- max height of bottom part.<br>
+Direction flip: <flip> -- Controls the direction of up/down for the brush.<br>
+
+**A brush size of 0 is recommended, but not required!**
+
+
+> Example presets:<br>
+> /b mt tm0.25 bm3.0 ts22 bs28 th6 bh18 m1.0 -- creates a nice sloped terrace.
+
+
 ***
 
 ## Permissions:
