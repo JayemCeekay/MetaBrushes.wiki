@@ -97,9 +97,9 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 >F[integer] -- number of recursions fill iteration<br>
 
 >Example presets:<br>
->/b e melt
->/b e lift
->/b e smooth
+>/b e melt<br>
+>/b e lift<br>
+>/b e smooth<br>
 
 ***
 
