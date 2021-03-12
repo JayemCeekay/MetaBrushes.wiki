@@ -87,6 +87,19 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 > Example presets:<br>
 > /b mt tm0.25 bm3.0 ts22 bs28 th6 bh18 m1.0 -- creates a nice sloped terrace.
 
+**ErodeBlend Brush:**<br>
+/b eb preset water e[integer] f[integer] E[integer] F[integer]<br>
+>water -- toggle include or exclude (default: exclude) water<br>
+>preset -- a preset for erosion, such as melt or fill<br>
+>e[integer] -- number of faces for erosion iteration<br>
+>f[integer] -- number of faces for fill iteration<br>
+>E[integer] -- number of recursions erosion iteration<br>
+>F[integer] -- number of recursions fill iteration<br>
+
+>Example presets:<br>
+>/b e melt
+>/b e lift
+>/b e smooth
 
 ***
 
