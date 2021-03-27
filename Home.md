@@ -69,7 +69,7 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 > /b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
 
 **MetaTerrace Brush:**<br>
-/b mt <flip> tm[decimal] bm[decimal] ts[integer] bs[integer] th[integer] bh[integer] <flip> -- _Creates a MetaTerrace starting at the point you click going down._
+/b mt flip tm[decimal] bm[decimal] ts[integer] bs[integer] th[integer] bh[integer] 
 
 > parameter descriptions:<br>
 > Intensity Scaling Multiplier: m[decimal] -- Intensity of the blending effect with surrounding terrain.<br>
@@ -88,9 +88,9 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 > /b mt tm0.25 bm3.0 ts22 bs28 th6 bh18 m1.0 -- creates a nice sloped terrace.
 
 **ErodeBlend Brush:**<br>
-/b eb preset water e[integer] f[integer] E[integer] F[integer]<br>
+/b eb [preset] water e[integer] f[integer] E[integer] F[integer]<br>
 >water -- toggle include or exclude (default: exclude) water<br>
->preset -- a preset for erosion, such as melt or fill<br>
+>[preset] -- a preset for erosion, such as melt or fill<br>
 >e[integer] -- number of faces for erosion iteration<br>
 >f[integer] -- number of faces for fill iteration<br>
 >E[integer] -- number of recursions erosion iteration<br>
@@ -100,6 +100,36 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 >/b e melt<br>
 >/b e lift<br>
 >/b e smooth<br>
+
+**MetaErode Brush:**<br>
+/b me i[decimal] r[integer] e[integer] f[integer] E[integer] F[integer] [preset]<br>
+>[preset] -- a preset for erosion, such as melt or fill<br>
+>e[integer] -- number of faces for erosion iteration<br>
+>f[integer] -- number of faces for fill iteration<br>
+>E[integer] -- number of recursions erosion iteration<br>
+>F[integer] -- number of recursions fill iteration<br>
+>i[decimal] -- multiplier of smoothing intensity threshold<br>
+>r[integer] -- radius of smoothing area<br>
+
+>Example presets:<br>
+>/b me i0.5 r1 e5 f2 E1 F1<br>
+
+
+
+**Stalag Brush:**<br>
+/b stal m[decimal] r[integer] h[integer] flip axis easing<br>
+>Multiplier: m[decimal] -- multiplier of smoothing intensity threshold<br>
+>Smoothing radius: r[integer] -- radius of smoothing area<br>
+>Height: h[integer] -- maximum height of brush<br>
+>flip: determines brush direction when locked to axis<br>
+>axis: determines if brush will be locked to axis<br>
+>[easing]: determines shape of brush<br>
+
+
+>Example presets:<br>
+>/b stal axis h15 m0.66 r1 sine with a brush size of 9 and a voxel of stone
+
+
 
 ***
 
