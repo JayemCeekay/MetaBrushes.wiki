@@ -129,7 +129,7 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 >Example presets:<br>
 >/b stal axis h15 m0.66 r1 sine with a brush size of 9 and a voxel of stone
 
-
+# UNLISTED BRUSHES COMING SOON
 
 ***
 
