@@ -129,6 +129,25 @@ _***BEWARE!!!*** The brush will continue for 128 blocks or until it hits enough 
 >Example presets:<br>
 >/b stal axis h15 m0.66 r1 sine with a brush size of 9 and a voxel of stone
 
+**MetaRidge Brush:**<br>
+/b mr h[integer] m[decimal] b[integer] flip uneven [cubic/sine/circ] smooth axis reset<br>
+>Height: h[integer] -- defines the max height of the ridge<br>
+>Multiplier: m[decimal] -- defines the multiplier of the smoothing intensity threshold for smooth mode<br>
+>Smoothing radius: b[integer] -- defines the radius of the smoothing operation of smooth mode -- KEEP TO A VALUE BELOW 3<br>
+>Flip: flip -- a toggle for the direction of the ridge when locked to the y-axis<br>
+>Axis: axis -- a toggle to lock or unlock the brush from the y-axis<br>
+>Easing: cubic/sine/circ -- a selection for the general shape of the ridge<br>
+>Uneven: uneven -- a toggle to randomize the height of each part of the ridge with the defined height as the maximum<br>
+>Reset: reset -- clears the current list of ridge path points<br>
+
+>Example presets:<br>
+>/b mr h12 axis m1.0 sine b2 uneven with a brush size of 10.<br>
+
+**Airosion Brush:**<br>
+/b wind r[decimal] l[integer] c[integer]<br>
+
+
+
 # UNLISTED BRUSHES COMING SOON
 
 ***
