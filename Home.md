@@ -172,3 +172,8 @@ The Airosion brush will launch wind streams starting from an area of your brush 
 * voxelsniper.brush.metaterrace
 * voxelsniper.brush.metasplines
 * voxelsniper.brush.erodeblend
+* voxelsniper.brush.metaerode
+* voxelsniper.brush.metablend
+* voxelsniper.brush.ridge
+* voxelsniper.brush.stalag
+* voxelsniper.brush.airosion
