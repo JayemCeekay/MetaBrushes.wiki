@@ -16,6 +16,10 @@ Simulates hydraulic erosion starting from a number of points c that last a lifet
 `/b hydr c0 l100 r2 with a /b of 0. - This lets you set a single path beginning exactly where you click.`<br>
 `/b hydr c0 l50 r10 with a /b of 0. - This lets you get a rather short and wide path. (may be slower to execute)`<br>
 
+
+<iframe width="1280" height="720" src="https://www.youtube.com/embed/7jJyUHGWpSY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
 ***
 
 **ErodeBlend Brush:**<br>
