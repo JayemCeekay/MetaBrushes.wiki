@@ -12,9 +12,9 @@ Simulates hydraulic erosion starting from a number of points c that last a lifet
 </p>
 
 **Recommended Presets**:<br>
-`/b hydr c10 l100 r2 with a /b of 10 and a /v of a placeholder such as wool. After using arrow a few times to set some paths, replace wool with air.`<br>
-`/b hydr c0 l100 r2 with a /b of 0. - This lets you set a single path beginning exactly where you click.`<br>
-`/b hydr c0 l50 r10 with a /b of 0. - This lets you get a rather short and wide path. (may be slower to execute)`<br>
+`/b hydr c10 l100 r2` with `/b 10` and `/v (material)` such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
+`/b hydr c1 l100 r2` with `/b of 0` - This lets you set a single path beginning exactly where you click.<br>
+`/b hydr c1 l50 r10` with `/b of 0` - This lets you get a rather short and wide path. (may be slower to execute)<br>
 
 Click below to go to the video!<br>
 
