@@ -32,3 +32,15 @@
 
 >Example presets:<br>
 >/b me i0.5 r1 e5 f2 E1 F1<br>
+
+**Airosion Brush:**<br>
+
+The Airosion brush will launch wind streams starting from an area of your brush size centered on your position towards the direction you are looking that will tear away the surfaces it comes in contact with as it travels. The streams will conform to and follow the shape of the surfaces it meets, and only tear away the surface blocks of a radius you define from the center of the stream. New streams are generated on each brush operation. In the future, gunpowder will allow you to repeat the latest streams generated with each use. The brush is similar to Hydrosion brush in that each stream has a specified lifetime. Improvements will be made in future updates.<br>
+
+/b wind r[decimal] l[integer] c[integer]<br>
+>Count: c[integer] -- defines the number of wind streams to generate.<br>
+>Radius: r[integer] -- defines how wide the wind stream should be which determines how much of the surface it tears away.<br>
+>Lifetime: l[integer] -- defines the lifetime of the wind streams generated.<br>
+
+**Example presets:**<br>
+/b wind c30 r3 l150 with a brush size of 30 and repeatedly click in the same spot while hovering a bit away from the area.<br>
