@@ -42,3 +42,16 @@
 
 >Example presets:<br>
 >/b mr h12 axis m1.0 sine b2 uneven with a brush size of 10.<br>
+
+**MetaTerrace Brush:**<br>
+/b mt flip tm[decimal] bm[decimal] ts[integer] bs[integer] th[integer] bh[integer] 
+
+> parameter descriptions:<br>
+> Intensity Scaling Multiplier: m[decimal] -- Intensity of the blending effect with surrounding terrain.<br>
+> Top Steepness Multiplier: tm[decimal] -- Top will have a slope of tm.<br>
+> Bottom Steepness Multiplier: bm[decimal] -- Bottom will have a slope of bm.<br>
+> Top Max Size: ts[integer] -- Top will start and brush size and go to ts.<br>
+> Bottom Max Size: bs[integer] -- Bottom will start at ts and end at bs.<br>
+> Top Max Height: th[integer] -- max hieght of top part.<br>
+> Bottom Max Height: bh[integer] -- max height of bottom part.<br>
+> Direction flip: <flip> -- Controls the direction of up/down for the brush.<br>
