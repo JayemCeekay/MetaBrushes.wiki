@@ -13,3 +13,18 @@ Spigot 1.12.2 -- Requires FastAsyncVoxelSniper and VoxelSniper 5 (version is cur
 All versions are accessible through my [Patreon](https://www.patreon.com/JayemCeekay)!
 
 ***
+## Permissions List:
+`metabrushes.metaballs`<br>
+`metabrushes.metavoxels`<br>
+`metabrushes.metacylinders`<br>
+`metabrushes.metasplines`<br>
+`metabrushes.metablend`<br>
+`metabrushes.stalacmite`<br>
+`metabrushes.metaridge`<br>
+`metabrushes.metaerode`<br>
+`metabrushes.hydrosion`<br>
+`metabrushes.airosion`<br>
+`metabrushes.enhancedspline`<br>
+`metabrushes.metaterrace`<br>
+`metabrushes.erodeblend`<br>
+`metabrushes.directionaloverlay`<br>
