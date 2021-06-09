@@ -13,5 +13,3 @@ Spigot 1.12.2 -- Requires FastAsyncVoxelSniper and VoxelSniper 5 (version is cur
 All versions are accessible through my [Patreon](https://www.patreon.com/JayemCeekay)!
 
 ***
-
-## Current Brushes:
