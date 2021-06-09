@@ -24,7 +24,7 @@ Click below to go to the video!<br>
 
 ## ErodeBlend Brush:<br>
 
-**Command Syntax**: `/b eb [preset]` or `/b eb e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] water`<br>
+**Command Syntax**:<br>`/b eb [preset]`<br>or<br>`/b eb e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] water`<br>
 
 **Example**: `/b eb e3 f3 E1 F1`<br>
 
