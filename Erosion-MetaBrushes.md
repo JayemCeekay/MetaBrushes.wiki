@@ -7,9 +7,9 @@
 **Permission**: `metabrushes.hydrosion`<br>
 
 **Description**:<br>
-<p>
-Simulates hydraulic erosion starting from a number of points c that last a lifetime l rolling down the landscape. The intensity of the erosion is based off the multiplier m and the radius of the erosion r. Your brush size will determine the area droplets can begin in. Leaving the m value at 0.0 will make erosion automatically adjust based off sediment collected.
-</p>
+
+Simulates hydraulic erosion starting from a number of points `c` that last a lifetime `l` rolling down the landscape. The intensity of the erosion is based off the multiplier `m` and the radius of the erosion `r`. Your brush size will determine the area droplets can begin in. Leaving the `m` value at 0.0 will make erosion automatically adjust based off sediment collected.
+
 
 **Recommended Presets**:<br>
 `/b hydr c10 l100 r2` with `/b 10` and `/v (material)` such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
@@ -22,19 +22,34 @@ Click below to go to the video!<br>
 
 ***
 
-**ErodeBlend Brush:**<br>
-/b eb [preset] water e[integer] f[integer] E[integer] F[integer]<br>
->water -- toggle include or exclude (default: exclude) water<br>
->[preset] -- a preset for erosion, such as melt or fill<br>
->e[integer] -- number of faces for erosion iteration<br>
->f[integer] -- number of faces for fill iteration<br>
->E[integer] -- number of recursions erosion iteration<br>
->F[integer] -- number of recursions fill iteration<br>
+## ErodeBlend Brush:<br>
 
->Example presets:<br>
->/b e melt<br>
->/b e lift<br>
->/b e smooth<br>
+**Command Syntax**: `/b eb [preset]` or `/b eb e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] water<br>
+
+**Example**: `/b eb e3 f3 E1 F1`<br>
+
+**Permission**: `metabrushes.erodeblend`<br>
+
+**Description**:
+<p>
+The erode blend brush is essentially a combination of the Erode brush and BlendBall brush from VoxelSniper. It has multiple presets and an optional argument to toggle including or excluding water from being affected by the brush.</p>
+
+**Argument Explanation**:<br>
+`/b eb [preset] water e[integer] f[integer] E[integer] F[integer]`<br>
+`water` -- toggle include or exclude (default: exclude) water<br>
+`[preset]` -- a preset for erosion, such as melt or fill<br>
+`e[integer]` -- number of faces for erosion iteration<br>
+`f[integer]` -- number of faces for fill iteration<br>
+`E[integer]` -- number of recursions erosion iteration<br>
+`F[integer]` -- number of recursions fill iteration<br>
+
+**Presets**:<br>
+`/b eb melt`<br>
+`/b eb fill`<br>
+`/b eb lift`<br>
+`/b eb smooth`<br>
+
+***
 
 **MetaErode Brush:**<br>
 /b me i[decimal] r[integer] e[integer] f[integer] E[integer] F[integer] [preset]<br>
