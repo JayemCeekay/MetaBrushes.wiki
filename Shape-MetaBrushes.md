@@ -55,3 +55,10 @@
 > Top Max Height: th[integer] -- max hieght of top part.<br>
 > Bottom Max Height: bh[integer] -- max height of bottom part.<br>
 > Direction flip: <flip> -- Controls the direction of up/down for the brush.<br>
+
+
+**MetaSplines Brush:**<br>
+/b ms r[decimal] m[integer] -- _Creates a MetaSpline using the points you set with the arrow, and finalize with gunpowder._
+
+> Example presets:<br>
+> /b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
