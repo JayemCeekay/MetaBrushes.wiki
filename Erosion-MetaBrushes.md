@@ -9,7 +9,6 @@
 **Description**:<br>
 Simulates hydraulic erosion starting from a number of points `c` that last a lifetime `l` rolling down the landscape. The intensity of the erosion is based off the multiplier `m` and the radius of the erosion `r`. Your brush size will determine the area droplets can begin in. Leaving the `m` value at 0.0 will make erosion automatically adjust based off sediment collected.
 
-
 **Recommended Presets**:<br>
 `/b hydr c10 l100 r2` with `/b 10` and `/v (material)` such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
 `/b hydr c1 l100 r2` with `/b of 0` - This lets you set a single path beginning exactly where you click.<br>
@@ -21,7 +20,30 @@ Click below to go to the video!<br>
 
 ***
 
-## ErodeBlend Brush:<br>
+### Airosion Brush:<br>
+
+**Command Syntax**: `/b wind c[particle count] l[lifetime] r[wind stream ending radius] m[intensity threshold multiplier]`<br>
+
+**Example**: `/b wind c20 l150 r3 m0.5`<br>
+
+**Permission**: `metabrushes.airosion`<br>
+
+**Description**:<br>
+The Airosion brush will launch wind streams starting from an area of your brush size centered on your position towards the direction you are looking that will tear away the surfaces it comes in contact with as it travels. The streams will conform to and follow the shape of the surfaces it meets, and only tear away the surface blocks of a radius you define from the center of the stream. New streams are generated on each brush operation. In the future, gunpowder will allow you to repeat the latest streams generated with each use. The brush is similar to Hydrosion brush in that each stream has a specified lifetime. Improvements will be made in future updates.
+
+**Argument Explanation**:<br>
+
+`/b wind r[decimal] l[integer] c[integer]`<br>
+`c[integer] -- defines the number of wind streams to generate`<br>
+`r[integer] -- defines how wide the wind stream should be which determines how much of the surface it tears away`<br>
+`l[integer] -- defines the lifetime of the wind streams generated`<br>
+
+**Recommended presets:**<br>
+`/b wind c30 r3 l150` with `/b 30` and `/v air`, click a few times in the same direction while hovering a bit away from the area. Then smooth the area with a smoothing tool such as MetaBlend brush, `/b mbb`, or MetaErode brush smooth preset `/b me smooth`. <br>
+
+***
+
+### ErodeBlend Brush:<br>
 
 **Command Syntax**:<br>`/b eb [preset]`<br>or<br>`/b eb e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] water`<br>
 
@@ -49,7 +71,7 @@ The ErodeBlend brush is essentially a combination of the Erode brush and BlendBa
 
 ***
 
-## MetaErode Brush:<br>
+### MetaErode Brush:<br>
 
 **Command Syntax**:<br>`/b me [preset]`<br>or<br>`/b me e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] i[intensity threshold multiplier] r[smoothing radius]`<br>
 
@@ -77,15 +99,3 @@ The MetaErode brush is a combination of the Erode brush from VoxelSniper and the
 `/b me lift`<br>
 
 ***
-
-**Airosion Brush:**<br>
-
-The Airosion brush will launch wind streams starting from an area of your brush size centered on your position towards the direction you are looking that will tear away the surfaces it comes in contact with as it travels. The streams will conform to and follow the shape of the surfaces it meets, and only tear away the surface blocks of a radius you define from the center of the stream. New streams are generated on each brush operation. In the future, gunpowder will allow you to repeat the latest streams generated with each use. The brush is similar to Hydrosion brush in that each stream has a specified lifetime. Improvements will be made in future updates.<br>
-
-/b wind r[decimal] l[integer] c[integer]<br>
->Count: c[integer] -- defines the number of wind streams to generate.<br>
->Radius: r[integer] -- defines how wide the wind stream should be which determines how much of the surface it tears away.<br>
->Lifetime: l[integer] -- defines the lifetime of the wind streams generated.<br>
-
-**Example presets:**<br>
-/b wind c30 r3 l150 with a brush size of 30 and repeatedly click in the same spot while hovering a bit away from the area.<br>
