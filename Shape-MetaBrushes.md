@@ -46,7 +46,7 @@ The MetaCylinders brush places a cylinder of discs going upwards with a height e
 
 **Command Syntax**: `/b stal m[Intensity Threshold Multiplier] h[height] [flip] [axis] [smooth] [easing]`<br>
 
-**Example**: `/b stal m1.0 h20 axis smooth`<br>
+**Example**: `/b stal m1.0 h20 axis smooth sine`<br>
 
 **Permission**: `metabrushes.stalacmite`<br>
 
@@ -58,7 +58,7 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 `h[integer]` -- maximum height of brush<br>
 `flip` -- determines brush direction when locked to axis<br>
 `axis` -- determines if brush will be locked to axis<br>
-`smooth` -- determines whether or not to smooth the brush outcome`<br>
+`smooth` -- determines whether or not to smooth the brush outcome<br>
 `easing` -- determines shape of brush. Options are `cubic`, `sine`, and `circ`<br>
 
 **Recommended Presets**:<br>
@@ -66,36 +66,64 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 
 ***
 
-**MetaRidge Brush:**<br>
-/b mr h[integer] m[decimal] b[integer] flip uneven [cubic/sine/circ] smooth axis reset<br>
->Height: h[integer] -- defines the max height of the ridge<br>
->Multiplier: m[decimal] -- defines the multiplier of the smoothing intensity threshold for smooth mode<br>
->Smoothing radius: b[integer] -- defines the radius of the smoothing operation of smooth mode -- KEEP TO A VALUE BELOW 3<br>
->Flip: flip -- a toggle for the direction of the ridge when locked to the y-axis<br>
->Axis: axis -- a toggle to lock or unlock the brush from the y-axis<br>
->Easing: cubic/sine/circ -- a selection for the general shape of the ridge<br>
->Uneven: uneven -- a toggle to randomize the height of each part of the ridge with the defined height as the maximum<br>
->Reset: reset -- clears the current list of ridge path points<br>
+## MetaRidge Brush:<br>
 
->Example presets:<br>
->/b mr h12 axis m1.0 sine b2 uneven with a brush size of 10.<br>
+**Command Syntax**: `/b mr m[intensity threshold multiplier] h[height] [flip] [uneven] [easing] [smooth] [axis] [reset]`<br>
 
-**MetaTerrace Brush:**<br>
-/b mt flip tm[decimal] bm[decimal] ts[integer] bs[integer] th[integer] bh[integer] 
+**Example**: `/b mr m1.0 h20 uneven sine smooth`<br>
 
-> parameter descriptions:<br>
-> Intensity Scaling Multiplier: m[decimal] -- Intensity of the blending effect with surrounding terrain.<br>
-> Top Steepness Multiplier: tm[decimal] -- Top will have a slope of tm.<br>
-> Bottom Steepness Multiplier: bm[decimal] -- Bottom will have a slope of bm.<br>
-> Top Max Size: ts[integer] -- Top will start and brush size and go to ts.<br>
-> Bottom Max Size: bs[integer] -- Bottom will start at ts and end at bs.<br>
-> Top Max Height: th[integer] -- max hieght of top part.<br>
-> Bottom Max Height: bh[integer] -- max height of bottom part.<br>
-> Direction flip: <flip> -- Controls the direction of up/down for the brush.<br>
+**Permission**: `metabrushes.metaridge`<br>
 
+**Description**:<br>
+The MetaRidge brush functions just like the Stalacmite brush, except it is done along a path set via a series of points using the arrow. Once a set of points has been created, the gunpowder can be used to generate the metaridge. The `uneven` parameter will make it so each section of the generated ridge has a randomized height. The `reset` parameter will clear all points set when used.
 
-**MetaSplines Brush:**<br>
-/b ms r[decimal] m[integer] -- _Creates a MetaSpline using the points you set with the arrow, and finalize with gunpowder._
+**Argument Explanation**:<br>
+`h[integer]` -- defines the max height of the ridge<br>
+`m[decimal]` -- defines the multiplier of the smoothing intensity threshold for smooth mode<br>
+`flip` -- a toggle for the direction of the ridge when locked to the y-axis<br>
+`axis` -- a toggle to lock or unlock the brush from the y-axis<br>
+`easing` -- a selection for the general shape of the ridge<br>
+`uneven` -- a toggle to randomize the height of each part of the ridge with the defined height as the maximum<br>
+`reset` -- clears the current list of ridge path points<br>
 
-> Example presets:<br>
-> /b ms r5 m1.0. This lets you make a nice river bed for plains like areas.
+**Recommended Presets**:<br>
+`/b mr h12 axis m1.0 sine uneven` with a brush size of 10.<br>
+
+***
+
+## MetaTerrace Brush:<br>
+
+**Command Syntax**: `/b mt m[intensity threshold multiplier] tm[top angle multiplier] bm[bottom angle multiplier] ts[top max size] bs[bottom max size] th[top height] bh[bottom height] flip`
+
+**Example**: `/b mt m1.0 tm0 bm0 ts18 bs26 th5 bh12`<br>
+
+**Permission**: `metabrushes.metaterrace`<br>
+
+**Description**:<br>
+The MetaTerrace brush will create a terrace-like shape that consists of 2 parts, a top and a bottom. The parameters for both parts can be changed to determine the shape of the brush. The `flip` parameter will reverse the direction of the brush.
+
+**Argument Explanation**:<br>
+`m[decimal]` -- Intensity of the blending effect with surrounding terrain.<br>
+`tm[decimal]` -- Top will have a slope of tm.<br>
+`bm[decimal]` -- Bottom will have a slope of bm.<br>
+`ts[integer]` -- Top will start and brush size and go to ts.<br>
+`bs[integer]` -- Bottom will start at ts and end at bs.<br>
+`th[integer]` -- max hieght of top part.<br>
+`bh[integer]` -- max height of bottom part.<br>
+`flip` -- Controls the direction of up/down for the brush.<br>
+
+***
+
+## MetaSplines Brush:<br>
+
+**Command Syntax**: `/b ms r[radius] m[Intensity Threshold Multiplier]`<br>
+
+**Example**: `/b ms r5 m1.0`<br>
+
+**Permission**: `metabrushes.metasplines`<br>
+
+**Description**:<br>
+The MetaSplines brush will create a spline based off the points you set using arrow. Using gunpowder will make it generate the spline. It will attempt to blend into the existing area.
+
+**Recommended Presets**:<br>
+`/b ms r5 m1.0` with a `/v air` -- This lets you make a nice river bed for plains like areas.
