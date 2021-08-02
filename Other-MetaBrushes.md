@@ -29,3 +29,20 @@ The Enhanced Spline brush generates a TCB spline from the points you set using a
 `/b es sr10 er10 q10 t0 c0 b0` --  This gets you a nice tube.<br>
 
 ***
+
+## MetaSnow Brush<br>
+
+**Command Syntax**: `/b ms r[number] h[number] -d/distance -t/terrain -s/smooth`<br>
+
+**Example**: `/b ms r2 h1 -s` or `/b ms r2 h1 smooth`<br>
+
+**Permission**: `metabrushes.metasnow`<br>
+
+**Description**:<br>
+The MetaSnow brush is amazing for creating smooth and flowing snowy landscapes. The arrow will allow the user to apply snow to the surface of terrain, and the gunpowder will allow smooth any existing snow when used. The `r` parameter will determine the radius of the smoothing algorithm for each block in the operation. Higher values will increase the amount of smoothing, while lower values will be less intense. The `h` parameter will determine the amount of height in snow to add to the brush. This will not affect the function of the gunpowder. The `-d`, `-t`, and `-s` parameters will toggle flags for making the arrow place snow with intensity based off distance from the center of the brush, make the smoothing algorithm ignore terrain, and enable smoothing after the arrow operation respectively. The gunpowder will perform only the smoothing algorithm to any snow within the area of the brush size.
+
+**Recommended Presets**:<br>
+`/b ms r5 h0 distance` -- This can get you a nice smooth winding cone shape depending how you set your points.<br>
+`/b es sr10 er10 q10 t0 c0 b0` --  This gets you a nice tube.<br>
+
+***
