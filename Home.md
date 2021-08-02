@@ -29,3 +29,4 @@ All versions are accessible through my [Patreon](https://www.patreon.com/JayemCe
 `metabrushes.erodeblend`<br>
 `metabrushes.directionaloverlay`<br>
 `metabrushes.metaerodeblend`<br>
+`metabrushes.metasnow`<br>
