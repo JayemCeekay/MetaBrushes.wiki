@@ -43,31 +43,19 @@ The Airosion brush will launch wind streams starting from an area of your brush 
 
 ***
 
-### ErodeBlend Brush:<br>
+### MetaErodeBlend Brush:<br>
 
-**Command Syntax**:<br>`/b eb [preset]`<br>or<br>`/b eb e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] water`<br>
+**Command Syntax**:<br>`/b meb [preset]`<br>or<br>`/b meb e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] water`<br>
 
-**Example**: `/b eb e3 f3 E1 F1`<br>
+**Example**: `/b meb e3 f3 E1 F1`<br>
 
-**Permission**: `metabrushes.erodeblend`<br>
+**Permission**: `metabrushes.metaerodeblend`<br>
 
 **Description**:<br>
-The ErodeBlend brush is essentially a combination of the Erode brush and BlendBall brush from VoxelSniper. It has multiple presets and an optional argument to toggle including or excluding water from being affected by the brush. Using the gunpowder will generally make the brush do the opposite of whatever the brush is set for.
+The MetaErodeBlend brush is essentially a combination of the MetaErode brush and MetaBlend brush. It will accept the parameters for both brushes. Using the gunpowder will generally make the brush do the opposite of whatever the brush is set for.
 
 **Argument Explanation**:<br>
-`/b eb [preset] e[integer] f[integer] E[integer] F[integer]`<br>
-`water` -- toggle include or exclude (default: exclude) water<br>
-`[preset]` -- a preset for erosion, such as melt or fill<br>
-`e[integer]` -- number of faces for erosion iteration<br>
-`f[integer]` -- number of faces for fill iteration<br>
-`E[integer]` -- number of recursions erosion iteration<br>
-`F[integer]` -- number of recursions fill iteration<br>
-
-**Presets**:<br>
-`/b eb melt`<br>
-`/b eb fill`<br>
-`/b eb lift`<br>
-`/b eb smooth`<br>
+*Please see the `MetaErode` and `MetaBlend` Brushes documentation for more information.
 
 ***
 
@@ -75,7 +63,7 @@ The ErodeBlend brush is essentially a combination of the Erode brush and BlendBa
 
 **Command Syntax**:<br>`/b me [preset]`<br>or<br>`/b me e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] i[intensity threshold multiplier] r[smoothing radius]`<br>
 
-**Example**: `/b me e3 f3 E1 F1 i0.85 r1`<br>
+**Example**: `/b me e3 f3 E1 F1 threshold[0.85] radius[1]`<br>
 
 **Permission**: `metabrushes.metaerode`<br>
 
@@ -85,12 +73,12 @@ The MetaErode brush is a combination of the Erode brush from VoxelSniper and the
 **Argument Explanation**:<br>
 `/b me [preset] i[decimal] r[integer] e[integer] f[integer] E[integer] F[integer]`<br>
 `[preset] -- a preset for erosion, such as melt or fill`<br>
-`e[integer] -- number of faces for erosion iteration`<br>
-`f[integer] -- number of faces for fill iteration`<br>
-`E[integer] -- number of recursions erosion iteration`<br>
-`F[integer] -- number of recursions fill iteration`<br>
-`i[decimal] -- multiplier of smoothing intensity threshold`<br>
-`r[integer] -- radius of smoothing area`<br>
+`erosionFaces[integer] -- number of faces for erosion iteration`<br>
+`fillFaces[integer] -- number of faces for fill iteration`<br>
+`erosionRecursions[integer] -- number of recursions erosion iteration`<br>
+`fillRecursions[integer] -- number of recursions fill iteration`<br>
+`threshold[decimal] -- multiplier of smoothing intensity threshold`<br>
+`radius[integer] -- radius of smoothing area`<br>
 
 **Presets**:<br>
 `/b me melt`<br>
