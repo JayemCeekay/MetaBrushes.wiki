@@ -1,18 +1,18 @@
 ### Hydrosion Brush:<br>
 
-**Command Syntax**: `/b hydro c[Particle Count] r[Radius] l[Lifetime] m[Intensity Threshold Multiplier]`<br>
+**Command Syntax**: `/b hydro droplets[Particle Count] radius[Radius] lifetime[Lifetime] threshold[Intensity Threshold Multiplier]`<br>
 
-**Example**: `/b hydro c10 r3 l150 m1.0`<br>
+**Example**: `/b hydro droplets[10] radius[3] lifetime[150] threshold[1.0]`<br>
 
 **Permission**: `metabrushes.hydrosion`<br>
 
 **Description**:<br>
-Simulates hydraulic erosion starting from a number of points `c` that last a lifetime `l` rolling down the landscape. The intensity of the erosion is based off the multiplier `m` and the radius of the erosion `r`. Your brush size will determine the area droplets can begin in. Leaving the `m` value at 0.0 will make erosion automatically adjust based off sediment collected.
+Simulates hydraulic erosion starting from a number of points set by `droplets` that last a `lifetime` rolling down the landscape. The intensity of the erosion is based off the `threshold` multiplier and the `radius` of the erosion. Your brush size will determine the area droplets can begin in. Leaving the `threshold` value at 0.0 will make erosion automatically adjust based off sediment collected.
 
 **Recommended Presets**:<br>
-`/b hydr c10 l100 r2` with `/b 10` and `/v (material)` such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
-`/b hydr c1 l100 r2` with `/b of 0` - This lets you set a single path beginning exactly where you click.<br>
-`/b hydr c1 l50 r10` with `/b of 0` - This lets you get a rather short and wide path. (may be slower to execute)<br>
+`/b hydro droplets[10] lifetime[100] radius[2]` with `/b 10` and `/v (material)` such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
+`/b hydro droplets[1] lifetime[100] radius[2]` with `/b of 0` - This lets you set a single path beginning exactly where you click.<br>
+`/b hydro droplets[1] lifetime[50] radius[10]` with `/b of 0` - This lets you get a rather short and wide path. (may be slower to execute)<br>
 
 Click below to go to the video!<br>
 
