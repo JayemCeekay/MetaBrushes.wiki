@@ -103,5 +103,7 @@ The MetaBlend brush is designed to blend the materials in an area. Its intensity
 `/b mbb radius[integer] threshold[decimal] air/liquid`<br>
 `radius[integer] -- determines the radius of the blending algorithm at each block`<br>
 `threshold[decimal] -- multiplier of blending intensity`<br>
+`air -- toggles letting the brush replaces blocks with air`<br>
+`liquid -- toggles letting the brush replace liquids with other nearby blocks`<br>
 
 ***
