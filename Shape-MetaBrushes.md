@@ -91,29 +91,6 @@ The MetaRidge brush functions just like the Stalacmite brush, except it is done 
 
 ***
 
-## MetaTerrace Brush:<br>
-
-**Command Syntax**: `/b mt m[intensity threshold multiplier] tm[top angle multiplier] bm[bottom angle multiplier] ts[top max size] bs[bottom max size] th[top height] bh[bottom height] flip`
-
-**Example**: `/b mt m1.0 tm0 bm0 ts18 bs26 th5 bh12`<br>
-
-**Permission**: `metabrushes.metaterrace`<br>
-
-**Description**:<br>
-The MetaTerrace brush will create a terrace-like shape that consists of 2 parts, a top and a bottom. The parameters for both parts can be changed to determine the shape of the brush. The `flip` parameter will reverse the direction of the brush.
-
-**Argument Explanation**:<br>
-`m[decimal]` -- Intensity of the blending effect with surrounding terrain.<br>
-`tm[decimal]` -- Top will have a slope of tm.<br>
-`bm[decimal]` -- Bottom will have a slope of bm.<br>
-`ts[integer]` -- Top will start and brush size and go to ts.<br>
-`bs[integer]` -- Bottom will start at ts and end at bs.<br>
-`th[integer]` -- max hieght of top part.<br>
-`bh[integer]` -- max height of bottom part.<br>
-`flip` -- Controls the direction of up/down for the brush.<br>
-
-***
-
 ## MetaSplines Brush:<br>
 
 **Command Syntax**: `/b ms r[radius] m[Intensity Threshold Multiplier]`<br>
