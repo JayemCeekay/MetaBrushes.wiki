@@ -1,15 +1,15 @@
 ## MetaBalls Brush:<br>
 
-**Command Syntax**: `/b mb m[Intensity Threshold Multiplier]`<br>
+**Command Syntax**: `/b mb threshold[decimal] radius[integer] gridSize[decimal]`<br>
 
-**Example**: `/b mb m0.85`<br>
+**Example**: `/b mb threshold[1.0] radius[2] gridSize[0.75]`<br>
 
 **Permission**: `metabrushes.metaballs`<br>
 
 **Description**:<br>
 The MetaBalls brush Places a metaball at the location you click that will blend into the surrounding area. Intensity threshold values higher than 1.0 makes the brush less intense, while lower values increase the overall intensity
 **Recommended Presets**:<br>
-`/b mb m1.0` with a brush size of `/b` of 8 - 12.
+`/b mb threshold[1.0]` with a brush size of `/b` of 8 - 12.
 
 ***
 
