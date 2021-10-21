@@ -87,3 +87,21 @@ The MetaErode brush is a combination of the Erode brush from VoxelSniper and the
 `/b me lift`<br>
 
 ***
+
+### MetaBlend Brush:<br>
+
+**Command Syntax**:<br>`/b mbb threshold[decimal] radius[integer] air/liquid`<br>
+
+**Example**: `/b mbb radius[1] threshold[1.0] air liquid`<br>
+
+**Permission**: `metabrushes.metablend`<br>
+
+**Description**:<br>
+The MetaBlend brush is designed to blend the materials in an area. Its intensity can be controlled with `threshold` and `radius`. The `air` parameter will toggle letting the brush replace blocks with air. The `liquid` parameter will toggle letting the brush replace liquids with other nearby blocks.
+
+**Argument Explanation**:<br>
+`/b mbb radius[integer] threshold[decimal] air/liquid`<br>
+`radius[integer] -- determines the radius of the blending algorithm at each block`<br>
+`threshold[decimal] -- multiplier of blending intensity`<br>
+
+***
