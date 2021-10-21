@@ -4,11 +4,9 @@ Can't find what you're looking for? Join the discord at https://discord.gg/cYW8C
 
 ***
 
-## Versions:
+## Currently Supported Versions:
 
-Spigot 1.16.5 -- Requires FastAsyncWorldEdit-637+ and FastAsyncVoxelSniper latest version
-
-Spigot 1.12.2 -- Requires FastAsyncVoxelSniper and VoxelSniper 5
+Spigot 1.15.2-1.17.1 -- Requires FastAsyncWorldEdit-1.17-350+ and FastAsyncVoxelSniper latest version
 
 All versions are accessible through my [Patreon](https://www.patreon.com/JayemCeekay)!
 
@@ -22,11 +20,10 @@ All versions are accessible through my [Patreon](https://www.patreon.com/JayemCe
 `metabrushes.stalacmite`<br>
 `metabrushes.metaridge`<br>
 `metabrushes.metaerode`<br>
+`metabrushes.metaerodeblend`<br>
 `metabrushes.hydrosion`<br>
 `metabrushes.airosion`<br>
 `metabrushes.enhancedspline`<br>
-`metabrushes.metaterrace`<br>
-`metabrushes.erodeblend`<br>
 `metabrushes.directionaloverlay`<br>
 `metabrushes.metaerodeblend`<br>
 `metabrushes.metasnow`<br>
