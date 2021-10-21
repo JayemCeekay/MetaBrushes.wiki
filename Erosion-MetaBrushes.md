@@ -1,4 +1,4 @@
-### Hydrosion Brush:<br>
+### Hydrosion Brush<br>
 
 **Command Syntax**: `/b hydro droplets[integer] radius[decimal] lifetime[integer] threshold[decimal]`<br>
 
@@ -20,7 +20,7 @@ Click below to go to the video! !VIDEO OUTDATED!<br>
 
 ***
 
-### Airosion Brush:<br>
+### Airosion Brush<br>
 
 **Command Syntax**: `/b wind streams[integer] lifetime[integer] radius[decimal] threshold[decimal]`<br>
 
@@ -44,7 +44,7 @@ The Airosion brush will launch wind streams starting from an area of your brush 
 
 ***
 
-### MetaErodeBlend Brush:<br>
+### MetaErodeBlend Brush<br>
 
 **Command Syntax**:<br>`/b meb [preset]`<br>or<br>`/b meb erosionFaces[integer] fillFaces[integer] erosionRecursions[integer] fillRecursions[integer] water`<br>
 
@@ -60,7 +60,7 @@ The MetaErodeBlend brush is essentially a combination of the MetaErode brush and
 
 ***
 
-### MetaErode Brush:<br>
+### MetaErode Brush<br>
 
 **Command Syntax**:<br>`/b me [preset]`<br>or<br>`/b me erosionFaces[integer] fillFaces[integer] erosionRecursions[integer] fillRecursions[integer] threshold[decimal]`<br>
 
@@ -88,7 +88,7 @@ The MetaErode brush is a combination of the Erode brush from VoxelSniper and the
 
 ***
 
-### MetaBlend Brush:<br>
+### MetaBlend Brush<br>
 
 **Command Syntax**:<br>`/b mbb threshold[decimal] radius[integer] air/liquid`<br>
 
