@@ -1,6 +1,6 @@
 ### Hydrosion Brush:<br>
 
-**Command Syntax**: `/b hydro droplets[Particle Count] radius[Radius] lifetime[Lifetime] threshold[Intensity Threshold Multiplier]`<br>
+**Command Syntax**: `/b hydro droplets[integer] radius[decimal] lifetime[integer] threshold[decimal]`<br>
 
 **Example**: `/b hydro droplets[10] radius[3] lifetime[150] threshold[1.0]`<br>
 
@@ -14,7 +14,7 @@ Simulates hydraulic erosion starting from a number of points set by `droplets` t
 `/b hydro droplets[1] lifetime[100] radius[2]` with `/b of 0` - This lets you set a single path beginning exactly where you click.<br>
 `/b hydro droplets[1] lifetime[50] radius[10]` with `/b of 0` - This lets you get a rather short and wide path. (may be slower to execute)<br>
 
-Click below to go to the video!<br>
+Click below to go to the video! !VIDEO OUTDATED!<br>
 
 [![MetaBrushes Hydrosion Example](https://i.imgur.com/aKFCfKy.png?1)](https://youtu.be/7jJyUHGWpSY "MetaBrushes Hydrosion Example")
 
@@ -22,9 +22,9 @@ Click below to go to the video!<br>
 
 ### Airosion Brush:<br>
 
-**Command Syntax**: `/b wind c[particle count] l[lifetime] r[wind stream ending radius] m[intensity threshold multiplier]`<br>
+**Command Syntax**: `/b wind streams[integer] lifetime[integer] radius[decimal] threshold[decimal]`<br>
 
-**Example**: `/b wind c20 l150 r3 m0.5`<br>
+**Example**: `/b wind streams[20] lifetime[150] radius[3] threshold[0.5]`<br>
 
 **Permission**: `metabrushes.airosion`<br>
 
@@ -33,10 +33,11 @@ The Airosion brush will launch wind streams starting from an area of your brush 
 
 **Argument Explanation**:<br>
 
-`/b wind r[decimal] l[integer] c[integer]`<br>
-`c[integer] -- defines the number of wind streams to generate`<br>
-`r[integer] -- defines how wide the wind stream should be which determines how much of the surface it tears away`<br>
-`l[integer] -- defines the lifetime of the wind streams generated`<br>
+`/b wind streams[integer] lifetime[integer] radius[decimal] threshold[decimal]`<br>
+`streams[integer] -- defines the number of wind streams to generate`<br>
+`radius[decimal] -- defines how wide the wind stream should be which determines how much of the surface it tears away`<br>
+`lifetime[integer] -- defines the lifetime of the wind streams generated`<br>
+`threshold[decimal] -- defines the intensity of the erosion based off a multiplier`<br>
 
 **Recommended presets:**<br>
 `/b wind c30 r3 l150` with `/b 30` and `/v air`, click a few times in the same direction while hovering a bit away from the area. Then smooth the area with a smoothing tool such as MetaBlend brush, `/b mbb`, or MetaErode brush smooth preset `/b me smooth`. <br>
@@ -63,7 +64,7 @@ The MetaErodeBlend brush is essentially a combination of the MetaErode brush and
 
 **Command Syntax**:<br>`/b me [preset]`<br>or<br>`/b me e[erosion faces] f[fill faces] E[erosion recursions] F[fill recursions] i[intensity threshold multiplier] r[smoothing radius]`<br>
 
-**Example**: `/b me e3 f3 E1 F1 threshold[0.85] radius[1]`<br>
+**Example**: `/b me erosionFaces[3] fillFaces[3] erosionRecursions[1] fillRecursions[1] threshold[0.85] radius[1]`<br>
 
 **Permission**: `metabrushes.metaerode`<br>
 
