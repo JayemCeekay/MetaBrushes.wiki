@@ -1,4 +1,4 @@
-## MetaBalls Brush:<br>
+## MetaBalls Brush<br>
 
 **Command Syntax**: `/b mb threshold[decimal] radius[integer] gridSize[decimal]`<br>
 
@@ -13,7 +13,7 @@ The MetaBalls brush Places a metaball at the location you click that will blend 
 
 ***
 
-## MetaVoxels Brush:<br>
+## MetaVoxels Brush<br>
 
 **Command Syntax**: `/b mvx m[Intensity Threshold Multiplier]`<br>
 
@@ -26,7 +26,7 @@ The MetaVoxels brush functions in the same way as the MetaBalls brush, but in th
 
 ***
 
-## MetaCylinders Brush:<br>
+## MetaCylinders Brush<br>
 
 **Command Syntax**: `/b mc m[Intensity Threshold Multiplier] [flip]`<br>
 
@@ -42,7 +42,7 @@ The MetaCylinders brush places a cylinder of discs going upwards with a height e
 
 ***
 
-## Stalacmite Brush:<br>
+## Stalacmite Brush<br>
 
 **Command Syntax**: `/b stal m[Intensity Threshold Multiplier] h[height] [flip] [axis] [smooth] [easing]`<br>
 
@@ -66,7 +66,7 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 
 ***
 
-## MetaRidge Brush:<br>
+## MetaRidge Brush<br>
 
 **Command Syntax**: `/b mr m[intensity threshold multiplier] h[height] [flip] [uneven] [easing] [smooth] [axis] [reset]`<br>
 
@@ -91,7 +91,7 @@ The MetaRidge brush functions just like the Stalacmite brush, except it is done 
 
 ***
 
-## MetaSplines Brush:<br>
+## MetaSplines Brush<br>
 
 **Command Syntax**: `/b ms r[radius] m[Intensity Threshold Multiplier]`<br>
 
