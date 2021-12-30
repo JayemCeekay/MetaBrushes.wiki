@@ -16,33 +16,33 @@ Each brush will also contain its own defaults if they are different from what is
 
 ## MetaBalls Brush<br>
 
+***Type: MetaBrush***<br>
+
 **Command Syntax**: `/b mb [MetaBrush Parameters]`<br>
 
-**Example**: `/b mb intensity[100] metaRadius[2] distance`<br>
+**Example**: `/b mb`<br>
 
 **Default MetaBrush Parameters**:<br>
-* intensity[100.0]
-* metaRadius[2]
 * gridMultiplier[0.75]
-* adapt = true
-* smooth = false
 * distance = true
 <br>
 
 **Permission**: `metabrushes.metaballs`<br>
 
 **Description**:<br>
-The MetaBalls brush Places a metaball at the location you click that will blend into the surrounding area. Intensity threshold values higher than 1.0 makes the brush less intense, while lower values increase the overall intensity
+The MetaBalls brush Places a metaball at the location you click that will adapt to the surrounding area. Intensity values higher than 100.0 makes the brush place more material, while lower values will reduce the amount of material placed.
 **Recommended Presets**:<br>
-`/b mb threshold[1.0]` with a brush size of `/b` of 8 - 12.
+`/b mb` with a brush size of `/b` of 12 - 18.
 
 ***
 
 ## MetaVoxels Brush<br>
 
-**Command Syntax**: `/b mvx m[Intensity Threshold Multiplier]`<br>
+***Type: MetaBrush***<br>
 
-**Example**: `/b mvx m1.0`<br>
+**Command Syntax**: `/b mvx [MetaBrush Parameters]`<br>
+
+**Example**: `/b mvx`<br>
 
 **Permission**: `metabrushes.metavoxels`<br>
 
