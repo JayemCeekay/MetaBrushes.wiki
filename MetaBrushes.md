@@ -4,13 +4,13 @@ A Regular Brush is one that does not accept performers such as VoxelSniper's Ero
 A Performer Brush is one that uses performers that can be changed to alter the operation of the brush, such as Ball, Overlay, or FillDown brushes.
 MetaBrushes adds a 3rd category called MetaBrushes, which utilize an additional algorithm performed at the end of each brush to either smooth the output or adapt it to nearby blocks.
 
-Each brush that is categoriezed as the type MetaBrush will make use of the following parameters in some way:
-* intensity[decimal]
-* metaRadius[integer]
-* gridMultiplier[decimal]
-* adapt
-* smooth
-* distance
+Each brush that is categorized as the type MetaBrush will make use of the following parameters in some way:
+* intensity[decimal] - determines the resulting intensity of the adaptation and smoothing algorithm.
+* metaRadius[integer] - defines the additional radius for determining the blocks affected by the adaptation and smoothing algorithm.
+* gridMultiplier[decimal] - defines the multiplier used for spacing out the grid points used for the adaptation and smoothing algorithm.
+* adapt - Toggles whether or not to adapt the brush to nearby blocks.
+* smooth - Toggles whether or not to smooth the brush.
+* distance - Toggles whether or not to use a distance-based algorithm for the adaptation section.
 
 ## MetaBalls Brush<br>
 
