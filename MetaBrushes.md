@@ -2,21 +2,32 @@
 Brushes in FastAsyncVoxelSniper and most versions of VoxelSniper are generally broken up into 2 primary categories, Regular Brushes or Performer Brushes.
 A Regular Brush is one that does not accept performers such as VoxelSniper's Erode, HeatRay, or Dome brushes.
 A Performer Brush is one that uses performers that can be changed to alter the operation of the brush, such as Ball, Overlay, or FillDown brushes.
-MetaBrushes adds a 3rd category called MetaBrushes, which utilize an additional algorithm performed at the end of each brush to either smooth the output or adapt it to nearby blocks.
+MetaBrushes adds a 3rd category called MetaBrushes, which are an extension of performer brushes, but utilize an additional algorithm performed at the end of each brush to either smooth the output or adapt it to nearby blocks.
 
-Each brush that is categorized as the type MetaBrush will make use of the following parameters in some way:
-* intensity[decimal] - determines the resulting intensity of the adaptation and smoothing algorithm.
-* metaRadius[integer] - defines the additional radius for determining the blocks affected by the adaptation and smoothing algorithm.
-* gridMultiplier[decimal] - defines the multiplier used for spacing out the grid points used for the adaptation and smoothing algorithm.
-* adapt - Toggles whether or not to adapt the brush to nearby blocks.
-* smooth - Toggles whether or not to smooth the brush.
-* distance - Toggles whether or not to use a distance-based algorithm for the adaptation section.
+Each brush that is categorized as the type MetaBrush will make use of these parameters in some way. The defaults for each and their descriptions are shown below:
+* **intensity[decimal]** - determines the resulting intensity of the adaptation and smoothing algorithm. Default is 100.0.
+* **metaRadius[integer]** - defines the additional radius for determining the blocks affected by the adaptation and smoothing algorithm. Default is 2.
+* **gridMultiplier[decimal]** - defines the multiplier used for spacing out the grid points used for the adaptation and smoothing algorithm. Default is 1.0.
+* **adapt** - Toggles whether or not to adapt the brush to nearby blocks. Default is enabled.
+* **smooth** - Toggles whether or not to smooth the brush. Default is disabled.
+* **distance** - Toggles whether or not to use a distance-based algorithm for the adaptation section. Default is enabled.
+
+Each brush will also contain its own defaults if they are different from what is shown above.
 
 ## MetaBalls Brush<br>
 
-**Command Syntax**: `/b mb threshold[decimal] radius[integer] gridSize[decimal]`<br>
+**Command Syntax**: `/b mb [MetaBrush Parameters]`<br>
 
-**Example**: `/b mb threshold[1.0] radius[2] gridSize[0.75]`<br>
+**Example**: `/b mb intensity[100] metaRadius[2] distance`<br>
+
+**Default MetaBrush Parameters**:<br>
+* intensity[100.0]
+* metaRadius[2]
+* gridMultiplier[0.75]
+* adapt = true
+* smooth = false
+* distance = true
+<br>
 
 **Permission**: `metabrushes.metaballs`<br>
 
