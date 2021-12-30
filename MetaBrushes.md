@@ -1,3 +1,17 @@
+# List of Brushes
+Brushes in FastAsyncVoxelSniper and most versions of VoxelSniper are generally broken up into 2 primary categories, Regular Brushes or Performer Brushes.
+A Regular Brush is one that does not accept performers such as VoxelSniper's Erode, HeatRay, or Dome brushes.
+A Performer Brush is one that uses performers that can be changed to alter the operation of the brush, such as Ball, Overlay, or FillDown brushes.
+MetaBrushes adds a 3rd category called MetaBrushes, which utilize an additional algorithm performed at the end of each brush to either smooth the output or adapt it to nearby blocks.
+
+Each brush that is categoriezed as the type MetaBrush will make use of the following parameters in some way:
+* intensity[decimal]
+* metaRadius[integer]
+* gridMultiplier[decimal]
+* adapt
+* smooth
+* distance
+
 ## MetaBalls Brush<br>
 
 **Command Syntax**: `/b mb threshold[decimal] radius[integer] gridSize[decimal]`<br>
