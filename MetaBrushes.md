@@ -12,7 +12,9 @@ Each brush that is categorized as the type MetaBrush will make use of these para
 * **smooth** - Toggles whether or not to smooth the brush. Default is disabled.
 * **distance** - Toggles whether or not to use a distance-based algorithm for the adaptation section. Default is enabled.
 
-Each brush will also contain its own defaults if they are different from what is shown above.
+Each brush will also contain its own default MetaBrush settings if they are different from what is shown above.
+
+Another thing that should be noted is that the style of parameters use in MetaBrushes differs from that of the usual VoxelSniper or FastAsyncVoxelSniper parameters for brushes. In MetaBrushes, there are generally 2 types of parameters, a value accepting parameter, and a toggle parameter. Value accepting prameters will be shown in parameter suggestions having an open bracket at the end of the parameter name, such as `intensity[`, and accept a value followed by a closing bracket. An example would be `intensity[100.0]`. A toggle parameter will simply be the parameter name by itself, such as `smooth`, repeated use of which will toggle the setting it handles between enabled and disabled.
 
 ## MetaBalls Brush<br>
 
