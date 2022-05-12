@@ -5,12 +5,12 @@ A Performer Brush is one that uses performers that can be changed to alter the o
 MetaBrushes adds a 3rd category called MetaBrushes, which are an extension of performer brushes, but utilize an additional algorithm performed at the end of each brush to either smooth the output or adapt it to nearby blocks.
 
 Each brush that is categorized as the type MetaBrush will make use of these parameters in some way. The defaults for each and their descriptions are shown below:
-* **intensity[decimal]** - determines the resulting intensity of the adaptation and smoothing algorithm. Default is 100.0.
-* **metaRadius[integer]** - defines the additional radius for determining the blocks affected by the adaptation and smoothing algorithm. Default is 2.
-* **gridMultiplier[decimal]** - defines the multiplier used for spacing out the grid points used for the adaptation and smoothing algorithm. Default is 1.0.
-* **adapt** - Toggles whether or not to adapt the brush to nearby blocks. Default is enabled.
-* **smooth** - Toggles whether or not to smooth the brush. Default is disabled.
-* **distance** - Toggles whether or not to use a distance-based algorithm for the adaptation section. Default is enabled.
+* `intensity[decimal]` - determines the resulting intensity of the adaptation and smoothing algorithm. Default is 100.0.
+* `metaRadius[integer]` - defines the additional radius for determining the blocks affected by the adaptation and smoothing algorithm. Default is 2.
+* `gridMultiplier[decimal]` - defines the multiplier used for spacing out the grid points used for the adaptation and smoothing algorithm. Default is 1.0.
+* `adapt` - Toggles whether or not to adapt the brush to nearby blocks. Default is enabled.
+* `smooth` - Toggles whether or not to smooth the brush. Default is disabled.
+* `distance` - Toggles whether or not to use a distance-based algorithm for the adaptation section. Default is enabled.
 
 Each brush will also contain its own default MetaBrush settings if they are different from what is shown above.
 
