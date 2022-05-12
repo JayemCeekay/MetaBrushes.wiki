@@ -27,3 +27,10 @@ All versions are accessible through my [Patreon](https://www.patreon.com/JayemCe
 `metabrushes.directionaloverlay`<br>
 `metabrushes.metaerodeblend`<br>
 `metabrushes.metasnow`<br>
+`metabrushes.coastalerosion`<br>
+`metabrushes.metablob`<br>
+`metabrushes.angledcliff`<br>
+`metabrushes.escarpment`<br>
+`metabrushes.watersmoothing`<br>
+`metabrushes.crack`<br>
+
