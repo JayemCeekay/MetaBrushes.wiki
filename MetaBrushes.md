@@ -1,3 +1,5 @@
+# THE WIKI IS A WORK IN PROGRESS
+
 # List of Brushes
 Brushes in FastAsyncVoxelSniper and most versions of VoxelSniper are generally broken up into 2 primary categories, Regular Brushes or Performer Brushes.
 A Regular Brush is one that does not accept performers such as VoxelSniper's Erode, HeatRay, or Dome brushes.
