@@ -95,9 +95,9 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 
 ## MetaSplines Brush<br>
 
-**Command Syntax**: `/b ms r[radius] m[Intensity Threshold Multiplier]`<br>
+**Command Syntax**: `/b ms r[radius] [MetaBrush Parameters]`<br>
 
-**Example**: `/b ms r5 m1.0`<br>
+**Example**: `/b ms radius[6.5]`<br>
 
 **Permission**: `metabrushes.metasplines`<br>
 
@@ -105,29 +105,53 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 The MetaSplines brush will create a spline based off the points you set using arrow. Using gunpowder will make it generate the spline. It will attempt to blend into the existing area.
 
 **Recommended Presets**:<br>
-`/b ms r5 m1.0` with a `/v air` -- This lets you make a nice river bed for plains like areas.
+`/b ms radius[6]` with a `/v air` -- This lets you make a nice river bed for plains like areas.
 
 ***
 
 ## Random Hydrosion Brush<br>
 
-**Command Syntax**: `/b hydro droplets[integer] radius[decimal] lifetime[integer] threshold[decimal]`<br>
+**Command Syntax**: `/b randhydro droplets[integer] radius[decimal] lifetime[integer] sediment[blockState] blending[decimal] <reverse> [MetaBrush Parameters]`<br>
 
-**Example**: `/b hydro droplets[10] radius[3] lifetime[150] threshold[1.0]`<br>
+**Example**: `/b randhydro droplets[10] radius[3] lifetime[150] `<br>
 
 **Permission**: `metabrushes.hydrosion`<br>
 
 **Description**:<br>
-Simulates hydraulic erosion starting from a number of points set by `droplets` that last a `lifetime` rolling down the landscape. The intensity of the erosion is based off the `threshold` multiplier and the `radius` of the erosion. Your brush size will determine the area droplets can begin in. Leaving the `threshold` value at 0.0 will make erosion automatically adjust based off sediment collected.
+Simulates randomized hydraulic erosion starting from a number of points set by `droplets` that last a `lifetime` rolling down the landscape. The intensity of the erosion is based off the `intensity` value and the `radius` of the erosion. Your brush size will determine the area droplets can start in. The `sediment` parameter will determine what material to place to simulate the sediment collecting at the bottom of the path the droplets take. The `blending` parameter determines how intense the paths should smoothed after erosion has taken place. This is useful for avoiding floating blocks and can make it look quite a bit nicer. Leaving `blending` at 0.0 will disable it. Setting `sediment` to none will disable the sediment placement.
 
 **Recommended Presets**:<br>
-`/b hydro droplets[10] lifetime[100] radius[2]` with `/b 10` and `/v (material)` such as wool. After using arrow a few times to set some paths, replace wool with air.<br>
-`/b hydro droplets[1] lifetime[100] radius[2]` with `/b of 0` - This lets you set a single path beginning exactly where you click.<br>
-`/b hydro droplets[1] lifetime[50] radius[10]` with `/b of 0` - This lets you get a rather short and wide path. (may be slower to execute)<br>
 
-Click below to go to the video! !VIDEO OUTDATED!<br>
+***
+## Maxima Hydrosion Brush<br>
 
-[![MetaBrushes Hydrosion Example](https://i.imgur.com/aKFCfKy.png?1)](https://youtu.be/7jJyUHGWpSY "MetaBrushes Hydrosion Example")
+**Command Syntax**: `/b maxhydro droplets[integer] radius[decimal] lifetime[integer] sediment[blockState] blending[decimal] <reverse> [MetaBrush Parameters]`<br>
+
+**Example**: `/b maxhydro droplets[10] radius[3] lifetime[150] `<br>
+
+**Permission**: `metabrushes.hydrosion`<br>
+
+**Description**:<br>
+Simulates hydraulic erosion starting from a number of points set by `droplets` located at the local maxima within your brush radius that last a `lifetime` rolling down the landscape. The intensity of the erosion is based off the `intensity` value and the `radius` of the erosion. Your brush size will determine the area droplets can start in. The `sediment` parameter will determine what material to place to simulate the sediment collecting at the bottom of the path the droplets take. The `blending` parameter determines how intense the paths should smoothed after erosion has taken place. This is useful for avoiding floating blocks and can make it look quite a bit nicer. Leaving `blending` at 0.0 will disable it. Setting `sediment` to none will disable the sediment placement. The `spawnRadius` parameter will determine how large an area should be used to determine if a location is a local maxima for droplet placement. Larger `spawnRadius` values will be slower, so a default of 2 or 3 is recommended.
+
+**Recommended Presets**:<br>
+
+
+***
+
+## Spread Hydrosion Brush<br>
+
+**Command Syntax**: `/b spreadhydro droplets[integer] radius[decimal] lifetime[integer] sediment[blockState] blending[decimal] <reverse> [MetaBrush Parameters]`<br>
+
+**Example**: `/b spreadhydro droplets[10] radius[3] lifetime[150] `<br>
+
+**Permission**: `metabrushes.hydrosion`<br>
+
+**Description**:<br>
+Simulates equally spread apart hydraulic erosion starting from a number of points set by `droplets` that last a `lifetime` rolling down the landscape. The intensity of the erosion is based off the `intensity` value and the `radius` of the erosion. Your brush size will determine the area droplets can start in. The `sediment` parameter will determine what material to place to simulate the sediment collecting at the bottom of the path the droplets take. The `blending` parameter determines how intense the paths should smoothed after erosion has taken place. This is useful for avoiding floating blocks and can make it look quite a bit nicer. Leaving `blending` at 0.0 will disable it. Setting `sediment` to none will disable the sediment placement.
+
+**Recommended Presets**:<br>
+
 
 ***
 
