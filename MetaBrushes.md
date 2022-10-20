@@ -101,9 +101,9 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 
 ## MetaSplines Brush<br>
 
-**Command Syntax**: `/b ms r[radius] [MetaBrush Parameters]`<br>
+**Command Syntax**: `/b msp r[radius] [MetaBrush Parameters]`<br>
 
-**Example**: `/b ms radius[6.5]`<br>
+**Example**: `/b msp radius[6.5]`<br>
 
 **Permission**: `metabrushes.metasplines`<br>
 
@@ -111,7 +111,7 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 The MetaSplines brush will create a spline based off the points you set using arrow. Using gunpowder will make it generate the spline. It will attempt to blend into the existing area.
 
 **Recommended Presets**:<br>
-`/b ms radius[6]` with a `/v air` -- This lets you make a nice river bed for plains like areas.
+`/b msp radius[6]` with a `/v air` -- This lets you make a nice river bed for plains like areas.
 
 ***
 
