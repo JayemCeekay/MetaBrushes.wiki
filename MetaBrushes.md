@@ -55,66 +55,41 @@ The MetaVoxels brush functions in the same way as the MetaBalls brush, but in th
 
 ## MetaCylinders Brush<br>
 
-**Command Syntax**: `/b mc m[Intensity Threshold Multiplier] [flip]`<br>
+**Command Syntax**: `/b mc height[decimal,decimal] [MetaBrush Parameters]`<br>
 
-**Example**: `/b mc m1.0` while using `/vh 12`<br>
+**Example**: `/b mc height[-7.5,7.5]`<br>
 
 **Permission**: `metabrushes.metacylinders`<br>
 
 **Description**:<br>
-The MetaCylinders brush places a cylinder of discs going upwards with a height equal to your voxelheight `/vh` that will attempt to blend into existing material. The flip parameter will make the brush start from where you click and go down instead of up. The gunpowder will remove material.
+The MetaCylinders brush places a cylinder of discs going upwards and downwards based off the lower and upper bounds of the `height` parameter. Much like the MetaBalls and MetaVoxels brushes, the arrow will place new material and the gunpowder will remove material.
 
 **Recommended Presets**:<br>
-`/b mc m1.0 flip` with a `/vh` of 5 and `/b` of 8.
+`/b mc height[-7.5,7.5]`, a `/b` of 10, and a `/voxel` of stone, then use arrow.
 
 ***
 
 ## Stalacmite Brush<br>
 
-**Command Syntax**: `/b stal m[Intensity Threshold Multiplier] h[height] [flip] [axis] [smooth] [easing]`<br>
+**Command Syntax**: `/b stal height[decimal] [type] [easing]`<br>
 
-**Example**: `/b stal m1.0 h20 axis smooth sine`<br>
+**Example**: `/b stal height[16] vision cubic`<br>
 
 **Permission**: `metabrushes.stalacmite`<br>
 
 **Description**:<br>
-The Stalacmite brush will extrude an area of terrain equal to your brush size from the point you click to a point that is a number of blocks equal to your set height away from the surface of the area. By default, the brush will always extrude blocks upwards vertically along the y-axis. The `flip` parameter will make it extrude blocks downwards instead. By toggling the `axis` parameter, the brush will no longer be locked to the y-axis and will extrude in a direction equal to the surface normal of the point you click. The `smooth` parameter will smooth the outcome of the brush. The `easing` parameter can be used to set the type of easing function you wish to use, which will determine the shape of the brush.
+The Stalacmite brush will extrude an area of terrain equal to your brush size from the point you click to a point that is a number of blocks equal to your set height away from the surface of the area. By default, the arrow will extrude blocks outwards, and gunpowder will push them inwards. The `axis`, `surface`, and `vision` parameters determine the orientation behavior of the brush. The `easing` parameter can be used to set the type of easing function you wish to use, which will roughly determine the shape of the brush.
 
 **Argument Explanation**:<br>
-`m[decimal]` -- multiplier of smoothing intensity threshold<br>
-`h[integer]` -- maximum height of brush<br>
-`flip` -- determines brush direction when locked to axis<br>
-`axis` -- determines if brush will be locked to axis<br>
-`smooth` -- determines whether or not to smooth the brush outcome<br>
+`height[decimal]` -- maximum height of brush<br>
+`axis` -- sets the brush type to be locked to the xyz axis<br>
+`vision` -- sets the brush type to be locked to your line of sight<br>
+`surface` -- sets the brush type to be locked to the surface angle of the point you click<br>
 `easing` -- determines shape of brush. Options are `cubic`, `sine`, and `circ`<br>
 
 **Recommended Presets**:<br>
-`/b stal axis h25 m0.66 smooth` with a brush size of 12 and a `/v` of stone
+`/b stal height[16] smooth vision` with a brush size of 12 and a `/voxel` of stone
 
-***
-
-## MetaRidge Brush<br>
-
-**Command Syntax**: `/b mr m[intensity threshold multiplier] h[height] [flip] [uneven] [easing] [smooth] [axis] [reset]`<br>
-
-**Example**: `/b mr m1.0 h20 uneven sine smooth`<br>
-
-**Permission**: `metabrushes.metaridge`<br>
-
-**Description**:<br>
-The MetaRidge brush functions just like the Stalacmite brush, except it is done along a path set via a series of points using the arrow. Once a set of points has been created, the gunpowder can be used to generate the metaridge. The `uneven` parameter will make it so each section of the generated ridge has a randomized height. The `reset` parameter will clear all points set when used.
-
-**Argument Explanation**:<br>
-`h[integer]` -- defines the max height of the ridge<br>
-`m[decimal]` -- defines the multiplier of the smoothing intensity threshold for smooth mode<br>
-`flip` -- a toggle for the direction of the ridge when locked to the y-axis<br>
-`axis` -- a toggle to lock or unlock the brush from the y-axis<br>
-`easing` -- a selection for the general shape of the ridge<br>
-`uneven` -- a toggle to randomize the height of each part of the ridge with the defined height as the maximum<br>
-`reset` -- clears the current list of ridge path points<br>
-
-**Recommended Presets**:<br>
-`/b mr h12 axis m1.0 sine uneven` with a brush size of 10.<br>
 
 ***
 
@@ -133,7 +108,8 @@ The MetaSplines brush will create a spline based off the points you set using ar
 `/b ms r5 m1.0` with a `/v air` -- This lets you make a nice river bed for plains like areas.
 
 ***
-## Hydrosion Brush<br>
+
+## Random Hydrosion Brush<br>
 
 **Command Syntax**: `/b hydro droplets[integer] radius[decimal] lifetime[integer] threshold[decimal]`<br>
 
@@ -176,50 +152,6 @@ The Airosion brush will launch wind streams starting from an area of your brush 
 
 **Recommended presets:**<br>
 `/b wind streams[30] radius[3] lifetime[150]` with `/b 30` and `/v air`, click a few times in the same direction while hovering a bit away from the area. Then smooth the area with a smoothing tool such as MetaBlend brush, `/b mbb`, or MetaErode brush smooth preset `/b me smooth`. <br>
-
-***
-
-## MetaErodeBlend Brush<br>
-
-**Command Syntax**:<br>`/b meb [preset]`<br>or<br>`/b meb erosionFaces[integer] fillFaces[integer] erosionRecursions[integer] fillRecursions[integer] water`<br>
-
-**Example**: `/b meb erosionFaces[3] fillFaces[3] erosionRecrusions[1] fillRecursions[1]` or `/b meb lift air radius[2]`<br>
-
-**Permission**: `metabrushes.metaerodeblend`<br>
-
-**Description**:<br>
-The MetaErodeBlend brush is essentially a combination of the MetaErode brush and MetaBlend brush. It will accept the parameters for both brushes. Using the gunpowder will generally make the brush do the opposite of whatever the brush is set for.
-
-**Argument Explanation**:<br>
-*Please see the `MetaErode` and `MetaBlend` Brushes documentation for more information.
-
-***
-
-## MetaErode Brush<br>
-
-**Command Syntax**:<br>`/b me [preset]`<br>or<br>`/b me erosionFaces[integer] fillFaces[integer] erosionRecursions[integer] fillRecursions[integer] threshold[decimal]`<br>
-
-**Example**: `/b me erosionFaces[3] fillFaces[3] erosionRecursions[1] fillRecursions[1] threshold[0.85]`<br>
-
-**Permission**: `metabrushes.metaerode`<br>
-
-**Description**:<br>
-The MetaErode brush is a combination of the Erode brush from VoxelSniper and the MetaBlend brush from MetaBrushes. 
-
-**Argument Explanation**:<br>
-`/b me [preset] threshold[decimal] erosionFaces[integer] fillFaces[integer] erosionRecursions[integer] fillRecursions[integer]`<br>
-`[preset] -- a preset for erosion, such as melt or fill`<br>
-`erosionFaces[integer] -- number of faces for erosion iteration`<br>
-`fillFaces[integer] -- number of faces for fill iteration`<br>
-`erosionRecursions[integer] -- number of recursions erosion iteration`<br>
-`fillRecursions[integer] -- number of recursions fill iteration`<br>
-`threshold[decimal] -- multiplier of smoothing intensity threshold`<br>
-
-**Presets**:<br>
-`/b me melt`<br>
-`/b me fill`<br>
-`/b me smooth`<br>
-`/b me lift`<br>
 
 ***
 
