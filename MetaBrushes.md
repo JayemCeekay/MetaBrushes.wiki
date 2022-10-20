@@ -36,6 +36,9 @@ The MetaBalls brush Places a metaball at the location you click that will adapt 
 **Recommended Presets**:<br>
 `/b mb` with a brush size of `/b` of 12 - 18.
 
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032689876488949801/unknown.png)<br>![](https://cdn.discordapp.com/attachments/800841718475653184/1032689876899995688/unknown.png)<br>![](https://cdn.discordapp.com/attachments/800841718475653184/1032689877294272572/unknown.png)<br>
+`Credit to Boxic for these images`
+
 ***
 
 ## MetaVoxels Brush<br>
