@@ -56,6 +56,10 @@ The MetaBalls brush Places a metaball at the location you click that will adapt 
 **Description**:<br>
 The MetaVoxels brush functions in the same way as the MetaBalls brush, but in the shape of a cube instead of a sphere.
 
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032724565878652998/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032690691828105318/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032690692243337246/unknown.png)
+
 ***
 
 ## MetaCylinders Brush<br>
@@ -70,13 +74,18 @@ The MetaVoxels brush functions in the same way as the MetaBalls brush, but in th
 The MetaCylinders brush places a cylinder of discs going upwards and downwards based off the lower and upper bounds of the `height` parameter. Much like the MetaBalls and MetaVoxels brushes, the arrow will place new material and the gunpowder will remove material.
 
 **Recommended Presets**:<br>
-`/b mc height[-7.5,7.5]`, a `/b` of 10, and a `/voxel` of stone, then use arrow.
+`/b mc height[-7.5,7.5]`, a `/b` of 10, and a `/voxel` of stone, then use arrow.<br>
+
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032691770233999490/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032691770787639349/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032691771374829668/unknown.png)<br>
+`Credit to Boxic for these images`
 
 ![Arrow MetaCylinders Brush](https://i.imgur.com/Xuvj8Tr.png)<br>
-`/b mc height[-7.5,20]`
+`/b mc height[-7.5,20]` with using mostly arrow.
 
 ![Arrow and Gunpowder MetaCylinders Brush](https://i.imgur.com/dlhJGnv.png)<br>
-`/b mc height[-7.5,20]` and `/b 25`
+`/b mc height[-7.5,20]` and `/b 25` with a mix of arrow and mostly gunpowder.
 ***
 
 ## Stalacmite Brush<br>
@@ -98,7 +107,14 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 `easing` -- determines shape of brush. Options are `cubic`, `sine`, and `circ`<br>
 
 **Recommended Presets**:<br>
-`/b stal height[16] smooth vision` with a brush size of 12 and a `/voxel` of stone
+`/b stal height[16] smooth vision` with a brush size of 12 and a `/voxel` of stone<br>
+
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032692872971030588/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032692873432420373/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032692874338373692/unknown.png)<br>
+`Credit to Boxic for these images`
+
+
 
 ![](https://i.imgur.com/sz1KcWx.png)
 
@@ -118,6 +134,10 @@ The MetaSplines brush will create a spline based off the points you set using ar
 **Recommended Presets**:<br>
 `/b msp radius[6]` with a `/v air` -- This lets you make a nice river bed for plains like areas.
 
+
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032727365299753102/2022-10-20_13.48.02.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032727737359683643/2022-10-20_13.50.221.png)<br>
+![](https://cdn.discordapp.com/attachments/800841718475653184/1032727636184666122/2022-10-20_13.50.22.png)
 ***
 
 ## Random Hydrosion Brush<br>
