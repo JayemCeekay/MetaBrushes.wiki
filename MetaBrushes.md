@@ -90,6 +90,7 @@ The Stalacmite brush will extrude an area of terrain equal to your brush size fr
 **Recommended Presets**:<br>
 `/b stal height[16] smooth vision` with a brush size of 12 and a `/voxel` of stone
 
+![](https://i.imgur.com/sz1KcWx.png)
 
 ***
 
