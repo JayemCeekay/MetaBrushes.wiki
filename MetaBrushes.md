@@ -67,6 +67,11 @@ The MetaCylinders brush places a cylinder of discs going upwards and downwards b
 **Recommended Presets**:<br>
 `/b mc height[-7.5,7.5]`, a `/b` of 10, and a `/voxel` of stone, then use arrow.
 
+![Arrow MetaCylinders Brush](https://i.imgur.com/Xuvj8Tr.png)<br>
+`/b mc height[-7.5,20]`
+
+![Arrow and Gunpowder MetaCylinders Brush](https://i.imgur.com/dlhJGnv.png)<br>
+`/b mc height[-7.5,20]` and `/b 25`
 ***
 
 ## Stalacmite Brush<br>
